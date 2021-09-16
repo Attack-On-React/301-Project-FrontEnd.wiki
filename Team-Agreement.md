@@ -48,12 +48,12 @@ Aseel Al-Saqer:
 
 Bashar Al-Damen
 
- - Creativity and Determination are my strengths points
+- Creativity and Determination are my strengths points
 
--  I love being creative and developing solutions that are completely out-of-the-box.
+- I love being creative and developing solutions that are completely out-of-the-box.
 Also, I’ve never been one to give up, even on my personal life, and that personality trait has definitely transpired into my career. When I’m involved in a project, I like to feel like I actually contributed to it in a significant way and that’s what feeds my determination and focus.
 
--  Communication
+- Communication
 
 Rihan Foudeh:
 - My strength points are :Collaborative and Flexible and Determination.
