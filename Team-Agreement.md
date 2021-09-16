@@ -47,6 +47,7 @@ Aseel Al-Saqer:
 - I think I want to develop (Critical Thinking and Creative Problem Solving and   Communication)
 
 Bashar Al-Damen
+
  - Creativity and Determination are my strengths points
 
 -  I love being creative and developing solutions that are completely out-of-the-box.
